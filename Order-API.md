@@ -1,4 +1,4 @@
-# Follow exemples for all operations in Order API
+# Follow examples for all operations in Order API
 
 ## Include new Order
 ```
