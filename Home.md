@@ -10,5 +10,3 @@ To use this project you need to have in your computer this tools:
 * [Postman](https://www.getpostman.com/downloads/)
 * [Git](https://git-scm.com)
 
-
-* [Order API](https://github.com/tbsouza/DM110-Projeto/wiki/Order-API)
