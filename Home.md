@@ -1,4 +1,4 @@
-DM110 - Desenvolvimento JavaEE
+DM110 - JavaEE Development
 
 To use this project you need to have in your computer this tools:
 
@@ -10,3 +10,6 @@ To use this project you need to have in your computer this tools:
 * [Postman](https://www.getpostman.com/downloads/)
 * [Git](https://git-scm.com)
 
+
+***
+Check Wiki pages [Order API](https://github.com/tbsouza/DM110-Projeto/wiki/Order-API) and [JMS Queue](https://github.com/tbsouza/DM110-Projeto/wiki/JMS-Queue) for more.
